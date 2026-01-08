@@ -1,0 +1,82 @@
+gestion_hotelera/
+│
+├── bd/
+│   └── esquema.sql                             A
+│
+├── config/
+│   └── conexion.php                            A
+│
+├── controladores/
+│   ├── AuthControlador.php                     A
+│   ├── ClienteControlador.php                  A
+│   ├── ConsumoControlador.php                  A
+│   ├── HabitacionControlador.php               A
+│   ├── MantenimientoControlador.php            A
+│   ├── ReservaControlador.php                  A
+│   ├── ServicioControlador.php                 A
+│   └── UsuarioControlador.php                  A
+│
+├── extra/
+│   └── estructura.txt                          A
+│
+├── recursos/
+│   ├── css/
+│   │   └── style.css                           A
+│   ├── img/
+│   │   └── habitaciones/
+│   │       └── No tiene nada
+│   ├── js/
+│   │   └── main.js                             A
+│   └── lib/
+│       ├── bootstrap/
+│       │   ├── css/
+│       │   │   ├── bootstrap.min.css
+│       │   │   └── desktop.ini
+│       │   ├── js/
+│       │   │   ├── bootstrap.bundle.min.js
+│       │   │   └── desktop.ini
+│       │   └── desktop.ini
+│       ├── chartjs/
+│       │   └── chart.min.js
+│       ├── datatables/
+│       │   ├── datatables.css
+│       │   ├── datatables.js
+│       │   ├── datatables.min.css
+│       │   └── datatables.min.js
+│       ├── fontawesome/
+│       │   ├── css/
+│       │   │   └── all.min.css
+│       │   └── webfonts/
+│       │       ├── fa-brands-400.woff2
+│       │       ├── fa-regular-400.woff2
+│       │       ├── fa-solid-900.woff2
+│       │       └── fa-v4compatibility.woff2    
+│       ├── fpdf/
+│       │   ├── font/
+│       │   │   └── Varios archivos php
+│       │   └── fpdf.php
+│       ├── jquery/
+│       │   └── jquery.min.js
+│       └── sweetalert2/
+│           ├── sweetalert2.all.min.js
+│           └── sweetalert2.min.css
+├── vistas/
+│   ├── paginas/
+│   │   ├── clientes.php                        A
+│   │   ├── consumos.php
+│   │   ├── dashboard.php                       A
+│   │   ├── habitaciones.php                    A
+│   │   ├── login.php                           A
+│   │   ├── logout.php                          A
+│   │   ├── mantenimiento.php                   A
+│   │   ├── register.php                        A
+│   │   ├── reservas.php                        A
+│   │   ├── servicios.php                       A
+│   │   └── usuarios.php                        A
+│   └── plantillas/
+│       ├── footer.php                          A
+│       ├── header.php                          A
+│       └── sidebar.php                         A
+│
+├── index.php                                   A
+└── ticket.php                                  A
